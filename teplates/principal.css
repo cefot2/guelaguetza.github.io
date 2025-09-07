@@ -1,0 +1,97 @@
+@charset "utf-8";
+body {
+	font: 100%/1.4 Verdana, Arial, Helvetica, sans-serif;
+	background: #42413C;
+	margin: 0;
+	padding: 0;
+	color: #000;
+}
+
+
+.subcontainer {
+	width: 1600px;
+	height: 1200px;
+	background-image: url(../imagenes/container.bkg.jpg);
+	background-repeat: repeat-x;
+	margin: 0;
+}
+.container {
+	width: 1300px;
+	background: #FFF; /* el valor automático de los lados, unido a la anchura, centra el diseño */
+	height: 1200px;
+	margin-top: 0;
+	margin-bottom: 0;
+	margin-left: auto;
+	margin-right: auto;
+}
+.header {
+	width: 1300px; /* el valor automático de los lados, unido a la anchura, centra el diseño */
+	height: 380px;
+	background-image: url(../imagenes/header.jpg);
+	background-repeat: repeat-x;
+	margin: 0;
+	float: left;
+}
+
+.nav {
+	width: 1300px; /* el valor automático de los lados, unido a la anchura, centra el diseño */
+	height: auto;
+	margin-bottom: 0;
+	background-color: #000;
+	margin-right: auto;
+	margin-left: auto;
+	float: right;
+}
+.nav ul{
+
+margin:0;
+	padding:0;
+	list-style: none;
+}
+.nav ul li{
+margin:0px;	
+}
+.nav ul li a{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	line-height: 20px;
+	color: #FFF;
+	text-decoration: none;
+	display: block;
+	float: left;
+	height: 40px;
+	width: 120px;
+	padding-left: 20px;
+	padding-top: 0px;
+	padding-right: 20px;
+}
+.nav ul li a:hover{
+	background-image: url(../imagenes/bkg_nav_hover.png);
+	background-repeat: repeat-x;
+}
+	
+
+.regiones {
+	width: 1300px; /* el valor automático de los lados, unido a la anchura, centra el diseño */
+	height: 110px;
+	background-image: none;
+	background-repeat: repeat-x;
+	float: left;
+}
+.content {
+	background-image: none;
+	height: 510px;
+	width: 1300px;
+	padding-right: 0;
+	padding-left: 0;
+	float: left;
+	font-size: 10px;
+}
+
+.footer {
+	width: 1300px; /* el valor automático de los lados, unido a la anchura, centra el diseño */
+	height: 120px;
+	background-image: url(../imagenes/footer.bkg.jpg);
+	background-repeat: repeat-x;
+	float: left;
+}
